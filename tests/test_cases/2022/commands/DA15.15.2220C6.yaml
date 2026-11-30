@@ -1,0 +1,5 @@
+command_id: DA15.15.2220C6
+test_cases:
+- expected_values:
+    QASHQAI_BOOST_P_SENS_V: 1657
+  response: 18DAF115056220C60679
