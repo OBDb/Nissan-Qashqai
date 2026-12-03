@@ -1,17 +1,11 @@
 command_id: DA15.15.222005
 test_cases:
 - expected_values:
-    QASHQAI_BAT_V: 12.29
-  response: 18DAF1150562200504CD
+    QASHQAI_BAT_V: 12.25
+  response: 18DAF1150562200504C9
 - expected_values:
-    QASHQAI_BAT_V: 12.46
-  response: 18DAF1150562200504DE
+    QASHQAI_BAT_V: 12.79
+  response: 18DAF1150562200504FF
 - expected_values:
-    QASHQAI_BAT_V: 14.3
-  response: 18DAF115056220050596
-- expected_values:
-    QASHQAI_BAT_V: 14.32
-  response: 18DAF115056220050598
-- expected_values:
-    QASHQAI_BAT_V: 14.34
-  response: 18DAF11505622005059A
+    QASHQAI_BAT_V: 12.81
+  response: 18DAF115056220050501

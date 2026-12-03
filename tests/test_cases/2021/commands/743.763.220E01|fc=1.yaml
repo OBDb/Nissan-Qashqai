@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     QASHQAI_ODO: 46391
   response: 76306620E0100B537
+- expected_values:
+    QASHQAI_ODO: 46403
+  response: 76306620E0100B543

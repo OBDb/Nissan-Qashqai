@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     QASHQAI_RL_WHL_SPD: 0
   response: 18DAF12D05624B020000
+- expected_values:
+    QASHQAI_RL_WHL_SPD: 43.42
+  response: 18DAF12D05624B0210F6
+- expected_values:
+    QASHQAI_RL_WHL_SPD: 54.45
+  response: 18DAF12D05624B021545

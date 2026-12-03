@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     QASHQAI_STEER_ANG_DA2D: -356.3
   response: 18DAF12D056201007214
+- expected_values:
+    QASHQAI_STEER_ANG_DA2D: 0
+  response: 18DAF12D056201007FFF
+- expected_values:
+    QASHQAI_STEER_ANG_DA2D: 0.8
+  response: 18DAF12D056201008007
+- expected_values:
+    QASHQAI_STEER_ANG_DA2D: 123.1
+  response: 18DAF12D0562010084CE

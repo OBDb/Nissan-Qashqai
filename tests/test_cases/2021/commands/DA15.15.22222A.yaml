@@ -1,5 +1,23 @@
 command_id: DA15.15.22222A
 test_cases:
 - expected_values:
+    QASHQAI_REFRIGERANT_P: 3.5
+  response: 18DAF1150562222A0023
+- expected_values:
+    QASHQAI_REFRIGERANT_P: 3.6
+  response: 18DAF1150562222A0024
+- expected_values:
+    QASHQAI_REFRIGERANT_P: 3.7
+  response: 18DAF1150562222A0025
+- expected_values:
     QASHQAI_REFRIGERANT_P: 3.8
   response: 18DAF1150562222A0026
+- expected_values:
+    QASHQAI_REFRIGERANT_P: 3.9
+  response: 18DAF1150562222A0027
+- expected_values:
+    QASHQAI_REFRIGERANT_P: 4
+  response: 18DAF1150562222A0028
+- expected_values:
+    QASHQAI_REFRIGERANT_P: 4.1
+  response: 18DAF1150562222A0029

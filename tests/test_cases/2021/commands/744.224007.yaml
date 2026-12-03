@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     QASHQAI_AC_STATUS: 136
   response: '7640762400788000000'
+- expected_values:
+    QASHQAI_AC_STATUS: 138
+  response: 764076240078A000000

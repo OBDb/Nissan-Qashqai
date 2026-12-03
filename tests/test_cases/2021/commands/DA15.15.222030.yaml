@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     QASHQAI_INT_CAM_PHASE_POS_TGT: 0
   response: 18DAF115056220300000
+- expected_values:
+    QASHQAI_INT_CAM_PHASE_POS_TGT: 35.5
+  response: 18DAF1150562203006EF
+- expected_values:
+    QASHQAI_INT_CAM_PHASE_POS_TGT: 36.5
+  response: 18DAF115056220300721
