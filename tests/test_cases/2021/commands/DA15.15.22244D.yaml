@@ -1,17 +1,8 @@
 command_id: DA15.15.22244D
 test_cases:
 - expected_values:
-    QASHQAI_MANIFOLD_AIR_T: 29
-  response: 18DAF1150562244D0BCC
-- expected_values:
-    QASHQAI_MANIFOLD_AIR_T: 30.1
-  response: 18DAF1150562244D0BD7
-- expected_values:
-    QASHQAI_MANIFOLD_AIR_T: 30.6
-  response: 18DAF1150562244D0BDC
-- expected_values:
-    QASHQAI_MANIFOLD_AIR_T: 33
-  response: 18DAF1150562244D0BF4
+    QASHQAI_MANIFOLD_AIR_T: 13.5
+  response: 18DAF1150562244D0B31
 - expected_values:
     QASHQAI_MANIFOLD_AIR_T: 33.5
   response: 18DAF1150562244D0BF9

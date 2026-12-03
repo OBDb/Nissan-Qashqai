@@ -1,17 +1,8 @@
 command_id: 744.22F467
 test_cases:
 - expected_values:
-    QASHQAI_ECT: 91
-  response: 7640462F46783
-- expected_values:
-    QASHQAI_ECT: 92
-  response: 7640462F46784
-- expected_values:
-    QASHQAI_ECT: 94
-  response: 7640462F46786
-- expected_values:
-    QASHQAI_ECT: 96
-  response: 7640462F46788
+    QASHQAI_ECT: 28
+  response: 7640462F46744
 - expected_values:
     QASHQAI_ECT: 97
   response: 7640462F46789

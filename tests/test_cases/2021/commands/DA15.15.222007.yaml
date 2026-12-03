@@ -1,17 +1,11 @@
 command_id: DA15.15.222007
 test_cases:
 - expected_values:
-    QASHQAI_EOT_DA15: 90.6
-  response: 18DAF115056220070E34
+    QASHQAI_EOT_DA15: 29.5
+  response: 18DAF115056220070BD1
 - expected_values:
-    QASHQAI_EOT_DA15: 90.7
-  response: 18DAF115056220070E35
+    QASHQAI_EOT_DA15: 59.3
+  response: 18DAF115056220070CFB
 - expected_values:
-    QASHQAI_EOT_DA15: 90.8
-  response: 18DAF115056220070E36
-- expected_values:
-    QASHQAI_EOT_DA15: 91.7
-  response: 18DAF115056220070E3F
-- expected_values:
-    QASHQAI_EOT_DA15: 92
-  response: 18DAF115056220070E42
+    QASHQAI_EOT_DA15: 86
+  response: 18DAF115056220070E06

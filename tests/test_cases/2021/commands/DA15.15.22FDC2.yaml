@@ -9,3 +9,24 @@ test_cases:
 - expected_values:
     QASHQAI_AVG_KNOCK_SIG: 0.03906
   response: 18DAF1150462FDC202
+- expected_values:
+    QASHQAI_AVG_KNOCK_SIG: 0.05859
+  response: 18DAF1150462FDC203
+- expected_values:
+    QASHQAI_AVG_KNOCK_SIG: 0.07812
+  response: 18DAF1150462FDC204
+- expected_values:
+    QASHQAI_AVG_KNOCK_SIG: 0.09765
+  response: 18DAF1150462FDC205
+- expected_values:
+    QASHQAI_AVG_KNOCK_SIG: 0.13671
+  response: 18DAF1150462FDC207
+- expected_values:
+    QASHQAI_AVG_KNOCK_SIG: 0.15624
+  response: 18DAF1150462FDC208
+- expected_values:
+    QASHQAI_AVG_KNOCK_SIG: 0.17576
+  response: 18DAF1150462FDC209
+- expected_values:
+    QASHQAI_AVG_KNOCK_SIG: 0.31247
+  response: 18DAF1150462FDC210

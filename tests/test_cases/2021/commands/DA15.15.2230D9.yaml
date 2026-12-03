@@ -1,5 +1,14 @@
 command_id: DA15.15.2230D9
 test_cases:
 - expected_values:
+    QASHQAI_ENG_STARTS_AFTER_PF: 0
+  response: 18DAF115056230D90000
+- expected_values:
     QASHQAI_ENG_STARTS_AFTER_PF: 1
   response: 18DAF115056230D90001
+- expected_values:
+    QASHQAI_ENG_STARTS_AFTER_PF: 2
+  response: 18DAF115056230D90002
+- expected_values:
+    QASHQAI_ENG_STARTS_AFTER_PF: 3
+  response: 18DAF115056230D90003

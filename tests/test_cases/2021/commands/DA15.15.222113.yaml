@@ -1,8 +1,14 @@
 command_id: DA15.15.222113
 test_cases:
 - expected_values:
+    QASHQAI_OIL_T: 29.9
+  response: 18DAF115056221130BD5
+- expected_values:
     QASHQAI_OIL_T: 91.9
   response: 18DAF115056221130E41
 - expected_values:
     QASHQAI_OIL_T: 92.4
   response: 18DAF115056221130E46
+- expected_values:
+    QASHQAI_OIL_T: 93.7
+  response: 18DAF115056221130E53
