@@ -1,0 +1,11 @@
+command_id: DA15.15.22F40B
+test_cases:
+- expected_values:
+    QASHQAI_ROUGH_TURBOCHARGER_P: 270
+  response: 18DAF1150462F40B1B
+- expected_values:
+    QASHQAI_ROUGH_TURBOCHARGER_P: 280
+  response: 18DAF1150462F40B1C
+- expected_values:
+    QASHQAI_ROUGH_TURBOCHARGER_P: 850
+  response: 18DAF1150462F40B55

@@ -1,0 +1,14 @@
+command_id: DA15.15.2228C6
+test_cases:
+- expected_values:
+    QASHQAI_FUEL_FLOW: 6.5536
+  response: 18DAF115056228C60050
+- expected_values:
+    QASHQAI_FUEL_FLOW: 6.63552
+  response: 18DAF115056228C60051
+- expected_values:
+    QASHQAI_FUEL_FLOW: 6.71744
+  response: 18DAF115056228C60052
+- expected_values:
+    QASHQAI_FUEL_FLOW: 21.2992
+  response: 18DAF115056228C60104

@@ -1,0 +1,20 @@
+command_id: DA15.15.22243F
+test_cases:
+- expected_values:
+    QASHQAI_INLET_AIR_T: 41.2
+  response: 18DAF1150562243F0C46
+- expected_values:
+    QASHQAI_INLET_AIR_T: 42.1
+  response: 18DAF1150562243F0C4F
+- expected_values:
+    QASHQAI_INLET_AIR_T: 42.2
+  response: 18DAF1150562243F0C50
+- expected_values:
+    QASHQAI_INLET_AIR_T: 44
+  response: 18DAF1150562243F0C62
+- expected_values:
+    QASHQAI_INLET_AIR_T: 44.4
+  response: 18DAF1150562243F0C66
+- expected_values:
+    QASHQAI_INLET_AIR_T: 46.6
+  response: 18DAF1150562243F0C7C

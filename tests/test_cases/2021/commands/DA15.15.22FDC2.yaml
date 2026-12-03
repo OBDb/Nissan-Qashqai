@@ -1,0 +1,11 @@
+command_id: DA15.15.22FDC2
+test_cases:
+- expected_values:
+    QASHQAI_AVG_KNOCK_SIG: 0
+  response: 18DAF1150462FDC200
+- expected_values:
+    QASHQAI_AVG_KNOCK_SIG: 0.01953
+  response: 18DAF1150462FDC201
+- expected_values:
+    QASHQAI_AVG_KNOCK_SIG: 0.03906
+  response: 18DAF1150462FDC202

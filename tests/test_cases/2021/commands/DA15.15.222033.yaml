@@ -1,0 +1,11 @@
+command_id: DA15.15.222033
+test_cases:
+- expected_values:
+    QASHQAI_CAM_DEPHASE_SOLENOID: 9.53
+  response: 18DAF1150562203303B9
+- expected_values:
+    QASHQAI_CAM_DEPHASE_SOLENOID: 11.56
+  response: 18DAF115056220330484
+- expected_values:
+    QASHQAI_CAM_DEPHASE_SOLENOID: 11.79
+  response: 18DAF11505622033049B

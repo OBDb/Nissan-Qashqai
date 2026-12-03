@@ -1,0 +1,5 @@
+command_id: DA15.15.22FE1D
+test_cases:
+- expected_values:
+    QASHQAI_BOOST_P_WASTEGATE: 0
+  response: 18DAF1150462FE1D00

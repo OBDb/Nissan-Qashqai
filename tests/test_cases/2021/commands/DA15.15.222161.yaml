@@ -1,0 +1,8 @@
+command_id: DA15.15.222161
+test_cases:
+- expected_values:
+    QASHQAI_CRANK_SIG_CORR: 0
+  response: 18DAF1150462216100
+- expected_values:
+    QASHQAI_CRANK_SIG_CORR: 1
+  response: 18DAF1150462216101

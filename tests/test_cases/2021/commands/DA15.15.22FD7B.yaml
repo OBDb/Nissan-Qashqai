@@ -1,0 +1,5 @@
+command_id: DA15.15.22FD7B
+test_cases:
+- expected_values:
+    QASHQAI_MIS_CNT_2: 0
+  response: 18DAF1150562FD7B0000

@@ -1,0 +1,5 @@
+command_id: DA15.15.222401
+test_cases:
+- expected_values:
+    QASHQAI_INLET_P: 1013
+  response: 18DAF1150562240103F5
