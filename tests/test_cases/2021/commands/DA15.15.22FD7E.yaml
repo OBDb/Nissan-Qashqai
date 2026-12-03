@@ -1,0 +1,23 @@
+command_id: DA15.15.22FD7E
+test_cases:
+- expected_values:
+    QASHQAI_KNOCK_2: 0.38819
+  response: 18DAF1150562FD7E013E
+- expected_values:
+    QASHQAI_KNOCK_2: 0.42115
+  response: 18DAF1150562FD7E0159
+- expected_values:
+    QASHQAI_KNOCK_2: 0.42237
+  response: 18DAF1150562FD7E015A
+- expected_values:
+    QASHQAI_KNOCK_2: 0.42603
+  response: 18DAF1150562FD7E015D
+- expected_values:
+    QASHQAI_KNOCK_2: 0.43824
+  response: 18DAF1150562FD7E0167
+- expected_values:
+    QASHQAI_KNOCK_2: 0.45045
+  response: 18DAF1150562FD7E0171
+- expected_values:
+    QASHQAI_KNOCK_2: 0.46754
+  response: 18DAF1150562FD7E017F

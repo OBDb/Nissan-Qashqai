@@ -1,0 +1,5 @@
+command_id: DA15.15.222874
+test_cases:
+- expected_values:
+    QASHQAI_COMBUSTION_MIS_CNT: 65535
+  response: 18DAF11505622874FFFF

@@ -1,0 +1,17 @@
+command_id: DA15.15.222057
+test_cases:
+- expected_values:
+    QASHQAI_ALTERNATOR_POWER: 350
+  response: 18DAF115056220570023
+- expected_values:
+    QASHQAI_ALTERNATOR_POWER: 530
+  response: 18DAF115056220570035
+- expected_values:
+    QASHQAI_ALTERNATOR_POWER: 580
+  response: 18DAF11505622057003A
+- expected_values:
+    QASHQAI_ALTERNATOR_POWER: 600
+  response: 18DAF11505622057003C
+- expected_values:
+    QASHQAI_ALTERNATOR_POWER: 610
+  response: 18DAF11505622057003D

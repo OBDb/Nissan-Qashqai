@@ -1,0 +1,5 @@
+command_id: DA15.15.222030
+test_cases:
+- expected_values:
+    QASHQAI_INT_CAM_PHASE_POS_TGT: 0
+  response: 18DAF115056220300000

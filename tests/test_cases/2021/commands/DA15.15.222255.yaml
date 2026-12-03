@@ -1,0 +1,8 @@
+command_id: DA15.15.222255
+test_cases:
+- expected_values:
+    QASHQAI_CAM_DEPHASE_MEAS_POS: 0
+  response: 18DAF115056222550000
+- expected_values:
+    QASHQAI_CAM_DEPHASE_MEAS_POS: 0.02
+  response: 18DAF115056222550001

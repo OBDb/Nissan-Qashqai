@@ -1,0 +1,23 @@
+command_id: DA15.15.2224D7
+test_cases:
+- expected_values:
+    QASHQAI_ESTIMATED_MANIFOLD_P: 32.4
+  response: 18DAF115056224D70144
+- expected_values:
+    QASHQAI_ESTIMATED_MANIFOLD_P: 32.6
+  response: 18DAF115056224D70146
+- expected_values:
+    QASHQAI_ESTIMATED_MANIFOLD_P: 32.9
+  response: 18DAF115056224D70149
+- expected_values:
+    QASHQAI_ESTIMATED_MANIFOLD_P: 33
+  response: 18DAF115056224D7014A
+- expected_values:
+    QASHQAI_ESTIMATED_MANIFOLD_P: 33.3
+  response: 18DAF115056224D7014D
+- expected_values:
+    QASHQAI_ESTIMATED_MANIFOLD_P: 33.4
+  response: 18DAF115056224D7014E
+- expected_values:
+    QASHQAI_ESTIMATED_MANIFOLD_P: 101
+  response: 18DAF115056224D703F2

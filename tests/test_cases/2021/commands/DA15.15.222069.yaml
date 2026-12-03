@@ -1,0 +1,20 @@
+command_id: DA15.15.222069
+test_cases:
+- expected_values:
+    QASHQAI_ENG_REFERENCE_TQ: 26.78125
+  response: 18DAF115056220690359
+- expected_values:
+    QASHQAI_ENG_REFERENCE_TQ: 26.90625
+  response: 18DAF11505622069035D
+- expected_values:
+    QASHQAI_ENG_REFERENCE_TQ: 27.0625
+  response: 18DAF115056220690362
+- expected_values:
+    QASHQAI_ENG_REFERENCE_TQ: 27.5
+  response: 18DAF115056220690370
+- expected_values:
+    QASHQAI_ENG_REFERENCE_TQ: 27.6875
+  response: 18DAF115056220690376
+- expected_values:
+    QASHQAI_ENG_REFERENCE_TQ: 55.25
+  response: 18DAF1150562206906E8
