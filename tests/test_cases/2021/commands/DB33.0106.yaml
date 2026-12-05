@@ -1,0 +1,32 @@
+command_id: DB33.0106
+test_cases:
+- expected_values:
+    SHRTFT1: -7.03125
+  response: 18DAF11503410677
+- expected_values:
+    SHRTFT1: -5.46875
+  response: 18DAF11503410679
+- expected_values:
+    SHRTFT1: 0
+  response: 18DAF11503410680
+- expected_values:
+    SHRTFT1: 0.78125
+  response: 18DAF11503410681
+- expected_values:
+    SHRTFT1: 2.34375
+  response: 18DAF11503410683
+- expected_values:
+    SHRTFT1: 3.125
+  response: 18DAF11503410684
+- expected_values:
+    SHRTFT1: 3.90625
+  response: 18DAF11503410685
+- expected_values:
+    SHRTFT1: 4.6875
+  response: 18DAF11503410686
+- expected_values:
+    SHRTFT1: 7.03125
+  response: 18DAF11503410689
+- expected_values:
+    SHRTFT1: 15.625
+  response: 18DAF11503410694
