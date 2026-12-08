@@ -50,7 +50,7 @@
   ]},
 { "hdr": "744", "cmd": {"22": "F467"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2022], "from": 2025 },
   "signals": [
-    {"id": "QASHQAI_ECT", "path": "Climate", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine coolant temperature"}
+    {"id": "QASHQAI_ECT", "path": "Climate", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine coolant temperature", "suggestedMetric": "engineCoolantTemperature"}
   ]},
 { "hdr": "744", "rax": "764", "dbg": true, "cmd": {"21": "10"}, "freq": 5,
   "signals": [
@@ -166,7 +166,7 @@
 { "hdr": "75C", "rax": "77C", "fcm1": true, "dbg": true, "cmd": {"21": "01"}, "freq": 0.25,
   "signals": [
     {"id": "QASHQAI_STEER_ANG",              "path": "Engine",   "fmt": {"bix": 16,  "len": 16, "max": 6553,                             "div": 10,                                "unit": "degrees"           }, "name": "Steer angle"},
-    {"id": "QASHQAI_VSS",                    "path": "Movement", "fmt": {"bix": 32,  "len": 16, "max": 6553,                             "div": 10,                                "unit": "kilometersPerHour" }, "name": "Vehicle speed"},
+    {"id": "QASHQAI_VSS",                    "path": "Movement", "fmt": {"bix": 32,  "len": 16, "max": 6553,                             "div": 10,                                "unit": "kilometersPerHour" }, "name": "Vehicle speed",                     "suggestedMetric": "speed"},
     {"id": "QASHQAI_SELECTOR_POS",           "path": "Engine",   "fmt": {"bix": 48,  "len": 8,  "max": 255,                                                                        "unit": "scalar"            }, "name": "Selector position"},
     {"id": "QASHQAI_HEAD_LAMP",              "path": "Engine",   "fmt": {"bix": 56,  "len": 1,  "max": 1,                                                                          "unit": "offon"             }, "name": "Head lamp"},
     {"id": "QASHQAI_REVERSE",                "path": "Engine",   "fmt": {"bix": 57,  "len": 1,  "max": 1,                                                                          "unit": "offon"             }, "name": "Reverse"},
@@ -273,7 +273,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1209"}, "freq": 1, "dbgfilter": { "to": 2013, "from": 2016 },
   "signals": [
-    {"id": "QASHQAI_MAF", "path": "Engine", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "gramsPerSecond" }, "name": "Mass air flow"}
+    {"id": "QASHQAI_MAF", "path": "Engine", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "gramsPerSecond" }, "name": "Mass air flow", "suggestedMetric": "massAirFlow"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1223"}, "freq": 1,
   "signals": [
@@ -312,7 +312,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1406"}, "freq": 5,
   "signals": [
-    {"id": "QASHQAI_ECT_7E0", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Coolant temperature"}
+    {"id": "QASHQAI_ECT_7E0", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Coolant temperature", "suggestedMetric": "engineCoolantTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "140E"}, "freq": 1,
   "signals": [
@@ -368,7 +368,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2095"}, "freq": 5,
   "signals": [
-    {"id": "QASHQAI_EOT_7E0", "path": "Engine", "fmt": { "len": 8, "max": 143, "min": -48, "mul": 3, "div": 4, "add": -48, "unit": "celsius" }, "name": "Engine oil temperature"}
+    {"id": "QASHQAI_EOT_7E0", "path": "Engine", "fmt": { "len": 8, "max": 143, "min": -48, "mul": 3, "div": 4, "add": -48, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2170"}, "freq": 0.25,
   "signals": [
@@ -601,7 +601,7 @@
   ]},
 { "hdr": "DA15", "rax": "15", "cmd": {"22": "2007"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
-    {"id": "QASHQAI_EOT_DA15", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273, "unit": "celsius" }, "name": "Engine oil temperature"}
+    {"id": "QASHQAI_EOT_DA15", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "DA15", "rax": "15", "cmd": {"22": "2030"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
@@ -625,7 +625,7 @@
   ]},
 { "hdr": "DA15", "rax": "15", "cmd": {"22": "2113"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
-    {"id": "QASHQAI_OIL_T", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273, "unit": "celsius" }, "name": "Oil temperature"}
+    {"id": "QASHQAI_OIL_T", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273, "div": 10, "add": -273, "unit": "celsius" }, "name": "Oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "DA15", "rax": "15", "cmd": {"22": "2161"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
@@ -725,7 +725,7 @@
   ]},
 { "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "111F"}, "freq": 5,
   "signals": [
-    {"id": "QASHQAI_EOT", "path": "Engine", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Engine oil temperature"}
+    {"id": "QASHQAI_EOT", "path": "Engine", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "1207"}, "freq": 1,
   "signals": [
@@ -757,7 +757,7 @@
   ]},
 { "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "2170"}, "freq": 5,
   "signals": [
-    {"id": "QASHQAI_ATF_T", "path": "Transmission", "fmt": {"bix": 232, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature"}
+    {"id": "QASHQAI_ATF_T", "path": "Transmission", "fmt": {"bix": 232, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "DA2D", "rax": "2D", "din": "03", "cmd": {"22": "0100"}, "freq": 0.25, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
@@ -785,7 +785,7 @@
   ]},
 { "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "1102"}, "freq": 0.25,
   "signals": [
-    {"id": "QASHQAI_VSS_DADA", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Vehicle speed"}
+    {"id": "QASHQAI_VSS_DADA", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
   ]},
 { "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "1104"}, "freq": 1,
   "signals": [
@@ -845,7 +845,7 @@
   ]},
 { "hdr": "DADB", "rax": "DB", "dbg": true, "cmd": {"22": "CF05"}, "freq": 5,
   "signals": [
-    {"id": "QASHQAI_HVBAT_V", "path": "Battery", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "volts" }, "name": "High voltage battery voltage"}
+    {"id": "QASHQAI_HVBAT_V", "path": "Battery", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "volts" }, "name": "High voltage battery voltage", "suggestedMetric": "tractionBatteryVoltage"}
   ]},
 { "hdr": "DADB", "rax": "DB", "dbg": true, "cmd": {"22": "CF06"}, "freq": 1,
   "signals": [
@@ -857,7 +857,7 @@
   ]},
 { "hdr": "DADB", "rax": "DB", "dbg": true, "cmd": {"22": "CF08"}, "freq": 1,
   "signals": [
-    {"id": "QASHQAI_HVBAT_CURRENT", "path": "Battery", "fmt": { "len": 16, "max": 1676, "min": -1600, "div": 20, "add": -1600, "unit": "amps" }, "name": "High voltage battery current"}
+    {"id": "QASHQAI_HVBAT_CURRENT", "path": "Battery", "fmt": { "len": 16, "max": 1676, "min": -1600, "div": 20, "add": -1600, "unit": "amps" }, "name": "High voltage battery current", "suggestedMetric": "tractionBatteryCurrent"}
   ]},
 { "hdr": "DADB", "rax": "DB", "dbg": true, "cmd": {"22": "CF09"}, "freq": 1,
   "signals": [
