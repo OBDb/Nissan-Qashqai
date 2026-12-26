@@ -1,0 +1,12 @@
+# Synthetic ISO-TP examples for J10 decoder tests.
+command_id: 7E0.7E8.222056|f=2010;2013
+test_cases:
+- expected_values:
+    QASHQAI_J10_COMB_MODE: 3
+  response: 7E804622056A3
+- expected_values:
+    QASHQAI_J10_COMB_MODE: 0
+  response: 7E80462205600
+- expected_values:
+    QASHQAI_J10_COMB_MODE: 15
+  response: 7E804622056FF
