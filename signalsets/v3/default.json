@@ -18,7 +18,15 @@
   ]},
 { "hdr": "743", "rax": "763", "fcm1": true, "dbg": true, "cmd": {"21": "01"}, "freq": 30,
   "signals": [
-    {"id": "QASHQAI_ODO_METER", "path": "Trips", "fmt": {"bix": 56, "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
+    {"id": "QASHQAI_ODO_METER",           "path": "Trips",          "fmt": {"bix": 56,  "len": 24, "max": 16777215,                                                                   "unit": "kilometers" }, "name": "Odometer",                                       "suggestedMetric": "odometer"},
+    {"id": "QASHQAI_METER_RPM",           "path": "Movement",       "fmt": {"bix": 80,  "len": 16, "max": 8191.875,             "div": 8,                                             "unit": "rpm"        }, "name": "Engine speed, instrument cluster",               "suggestedMetric": "engineSpeed"},
+    {"id": "QASHQAI_METER_ECT",           "path": "Engine",         "fmt": {"bix": 104, "len": 8,  "max": 215,      "min": -40,           "add": -40, "nullmin": -40,                 "unit": "celsius"    }, "name": "Engine coolant temperature, instrument cluster", "suggestedMetric": "engineCoolantTemperature"},
+    {"id": "QASHQAI_METER_ESP_OFF",       "path": "Control",        "fmt": {"bix": 129, "len": 1,  "max": 1,                                                                          "unit": "offon"      }, "name": "Stability control off indicator"},
+    {"id": "QASHQAI_METER_DOOR",          "path": "Doors",          "fmt": {"bix": 132, "len": 1,  "max": 1,                                                                          "unit": "offon"      }, "name": "Door open indicator"},
+    {"id": "QASHQAI_METER_BELT",          "path": "Seatbelts",      "fmt": {"bix": 260, "len": 1,  "max": 1,                                                                          "unit": "offon"      }, "name": "Driver belt reminder"},
+    {"id": "QASHQAI_METER_AAT",           "path": "Climate",        "fmt": {"bix": 296, "len": 8,  "max": 215,      "min": -40,           "add": -40, "nullmin": -40,                 "unit": "celsius"    }, "name": "Outside temperature, instrument cluster",        "description": "Reads in °F on a car whose cluster is set to °F."},
+    {"id": "QASHQAI_METER_CRUISE_MODE",   "path": "Cruise control", "fmt": {"bix": 496, "len": 8,  "max": 255,                                                                        "unit": "scalar"     }, "name": "Cruise and limiter mode code"},
+    {"id": "QASHQAI_METER_CRUISE_TARGET", "path": "Cruise control", "fmt": {"bix": 504, "len": 8,  "max": 255,                                                        "nullmax": 254, "unit": "scalar"     }, "name": "Cruise target code"}
   ]},
 { "hdr": "743", "rax": "763", "fcm1": true, "cmd": {"22": "0E01"}, "freq": 1, "filter": { "to": 2013, "from": 2021 }, "dbgfilter": { "from": 2025 },
   "signals": [
@@ -452,6 +460,10 @@
   "signals": [
     {"id": "QASHQAI_CRUISE_CTRL_SPD", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Cruise control/speed limiter buttons"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "2056"}, "freq": 5, "filter": { "to": 2013 },
+  "signals": [
+    {"id": "QASHQAI_COMB_MODE", "path": "Engine", "fmt": {"bix": 4, "len": 4, "max": 15, "unit": "scalar" }, "name": "Combustion mode code"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2079"}, "freq": 0.25,
   "signals": [
     {"id": "QASHQAI_PARKING_BRAKE",       "path": "Control",      "fmt": {"bix": 3, "len": 1, "max": 1, "unit": "offon" }, "name": "Parking brake"},
@@ -501,6 +513,14 @@
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "22AA"}, "freq": 3600,
   "signals": [
     {"id": "QASHQAI_STARTER_WEAR_CNT", "path": "Engine", "fmt": {"bix": 40, "len": 24, "max": 16777215, "unit": "scalar" }, "name": "Starter wear counter"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "242C"}, "freq": 30, "filter": { "to": 2013 },
+  "signals": [
+    {"id": "QASHQAI_DPF_SOOT", "path": "Emissions", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "scalar" }, "name": "Diesel particulate filter soot estimate", "description": "In grams."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "dbg": true, "cmd": {"22": "2442"}, "freq": 5, "filter": { "to": 2013 },
+  "signals": [
+    {"id": "QASHQAI_DPF_INLET_T", "path": "Emissions", "fmt": { "len": 16, "max": 6280.5, "min": -273, "div": 10, "add": -273, "unit": "celsius" }, "name": "Diesel particulate filter inlet temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2C04"}, "freq": 1,
   "signals": [
